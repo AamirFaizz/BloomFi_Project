@@ -5,7 +5,8 @@ import { RiMenuFoldFill } from '@remixicon/react'
 import { Link } from 'react-router'
 import Section1st from './Section1st'
 import Section2nd from './Section2nd'
-import Seaction3rd from './Seaction3rd'
+import Section3rd from './Section3rd'
+import Section4th from './Section4th'
 
 const Navbar = () => {
 
@@ -48,7 +49,8 @@ const Navbar = () => {
             </section>
             <Section1st />
             <Section2nd />
-            <Seaction3rd />
+            <Section3rd />
+            <Section4th />
         </>
     )
 }
