@@ -5,7 +5,7 @@ import { RiDragMove2Fill } from '@remixicon/react'
 
 const Section1st = () => {
     return (
-        <section className='px-5 md:px-10 pb-5'>
+        <section className='px-5 sm:px-10 pb-5'>
             <div style={{ backgroundImage: `url(${banner})` }} className='rounded-xl h-96 sm:h-screen w-full bg-cover bg-center mt-3 sm:mt-0'>
                 <div className='flex flex-col gap-3 sm:gap-6 items-center'>
 

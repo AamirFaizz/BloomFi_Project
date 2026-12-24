@@ -5,6 +5,7 @@ import { RiMenuFoldFill } from '@remixicon/react'
 import { Link } from 'react-router'
 import Section1st from './Section1st'
 import Section2nd from './Section2nd'
+import Seaction3rd from './Seaction3rd'
 
 const Navbar = () => {
 
@@ -12,7 +13,7 @@ const Navbar = () => {
 
     return (
         <>
-            <section className='flex justify-between items-center max-w-full px-5 md:px-15 lg:px-25 py-4 md:py-5'>
+            <section className='flex justify-between items-center max-w-full px-5 sm:px-10 md:px-15 lg:px-25 py-4 md:py-5'>
 
                 <div className='flex gap-3 items-center text-lg font-semibold'>
                     <h5><RiDragMove2Fill /></h5>
@@ -47,6 +48,7 @@ const Navbar = () => {
             </section>
             <Section1st />
             <Section2nd />
+            <Seaction3rd />
         </>
     )
 }
