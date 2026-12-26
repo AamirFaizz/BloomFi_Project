@@ -7,6 +7,7 @@ import Section1st from './Section1st'
 import Section2nd from './Section2nd'
 import Section3rd from './Section3rd'
 import Section4th from './Section4th'
+import Section5th from './Section5th'
 
 const Navbar = () => {
 
@@ -51,6 +52,7 @@ const Navbar = () => {
             <Section2nd />
             <Section3rd />
             <Section4th />
+            <Section5th />
         </>
     )
 }
