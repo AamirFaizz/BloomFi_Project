@@ -4,7 +4,7 @@ import KuCoin from '../Photos/KuCoin_logo.png'
 import NGC from '../Photos/NGC_logo.png'
 import NxGen from '../Photos/NxGen_logo.png'
 import Matter from '../Photos/Matter_Labs_logo.png'
-import DexTools from '../Photos/DexTools_logo.png'
+import DEXTools from '../Photos/DEXTools_logo.png'
 import NGRAVE from '../Photos/NGRAVE_logo.png'
 
 const Section4th = () => {
@@ -20,7 +20,7 @@ const Section4th = () => {
                 <img className='md:w-28' src={NGC} alt="" />
                 <img className='md:w-28' src={NxGen} alt="" />
                 <img className='md:w-28' src={Matter} alt="" />
-                <img className='md:w-28' src={DexTools} alt="" />
+                <img className='md:w-28' src={DEXTools} alt="" />
                 <img className='md:w-28' src={NGRAVE} alt="" />
             </div>
         </section>
