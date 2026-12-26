@@ -1,5 +1,5 @@
 
-import second from '../Photos/second.png'
+import Second from '../Photos/Second.png'
 import { RiArrowRightCircleLine } from '@remixicon/react'
 
 const Section5th = () => {
@@ -11,7 +11,7 @@ const Section5th = () => {
                 <p className='opacity-65'>Lorem ipsum dolor sit amet consectetur <br className='hidden lg:block' /> adipisicing elit. Inventore corporis harum expedita <br className='hidden lg:block' /> esse, fuga natus earum.</p>
             </div>
 
-            <div style={{ backgroundImage: `url(${second})` }} className='bg-cover md:w-105 bg-right flex flex-col gap-5 py-5 px-7 rounded-xl'>
+            <div style={{ backgroundImage: `url(${Second})` }} className='bg-cover md:w-105 bg-right flex flex-col gap-5 py-5 px-7 rounded-xl'>
                 <h2 className='font-medium'>Business</h2>
                 <p className='font-medium'>Lorem ipsum dolor sit amet, <br className='hidden lg:block' /> consectetur adipisicing elit. Architecto <br className='hidden lg:block' /> omnis unde porro quas itaque <br className='hidden lg:block' /> commodi enim fugit repellendus.</p>
                 <div className='flex gap-4 text-white'>
